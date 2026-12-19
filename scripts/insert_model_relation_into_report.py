@@ -3,8 +3,8 @@ from pathlib import Path
 from docx import Document
 
 
-SRC = Path("/Users/xinxinhuashe/Library/Containers/com.tencent.xinWeChat/Data/Documents/xwechat_files/wxid_ah3md0gkwwsx22_bc68/temp/drag/基于文本挖掘的小红书食品种草笔记情感对点赞热度的影响研究.docx")
-OUT = Path("/Users/xinxinhuashe/Documents/1/python课/小组共享材料/基于文本挖掘的小红书食品种草笔记情感对点赞热度的影响研究_补充模型关系版.docx")
+SRC = (Path(__file__).resolve().parents[1] / "local_inputs" / "report.docx")
+OUT = (Path(__file__).resolve().parents[1] / "小组共享材料/基于文本挖掘的小红书食品种草笔记情感对点赞热度的影响研究_补充模型关系版.docx")
 
 
 HEADING = "鲁棒性检验"

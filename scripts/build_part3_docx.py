@@ -12,7 +12,7 @@ from docx.oxml.ns import qn
 from docx.shared import Cm, Pt, RGBColor
 
 
-BASE_DIR = Path("/Users/xinxinhuashe/Documents/1/python课")
+BASE_DIR = Path(__file__).resolve().parents[1]
 OUTPUT_DIR = BASE_DIR / "output/docx"
 DOCX_PATH = OUTPUT_DIR / "第三部分_数据预处理与变量构建.docx"
 

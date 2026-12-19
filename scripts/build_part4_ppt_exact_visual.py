@@ -6,7 +6,7 @@ from pptx.enum.text import MSO_ANCHOR, PP_ALIGN
 from pptx.util import Inches, Pt
 
 
-ROOT = Path("/Users/xinxinhuashe/Documents/1/python课")
+ROOT = Path(__file__).resolve().parents[1]
 VIS_DIR = ROOT / "第四部分PPT视觉稿"
 OUT = ROOT / "小组共享材料" / "第四部分_实证模型与数据分析_视觉稿高清还原版.pptx"
 

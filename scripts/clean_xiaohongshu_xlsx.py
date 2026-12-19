@@ -12,7 +12,7 @@ from xml.etree import ElementTree as ET
 from zipfile import ZipFile
 
 
-BASE_DIR = Path("/Users/xinxinhuashe/Documents/1/python课")
+BASE_DIR = Path(__file__).resolve().parents[1]
 INPUT_FILE = BASE_DIR / "python/数据集/小红书数据汇总/小红书对应数据.xlsx"
 OUTPUT_DIR = BASE_DIR / "output/cleaned_xiaohongshu"
 

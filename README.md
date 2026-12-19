@@ -42,3 +42,9 @@ python3 verify_results.py
 - [查看数据结果说明](./最终成果汇总/03_数据结果/README.md)
 
 复现分析时可进入 [`scripts`](./scripts/) 查看处理脚本，研究过程材料统一存放在 [`过程归档`](./过程归档/README.md)。
+
+## 历史脚本的使用范围
+
+除上文两份回归脚本外，清洗、图表和汇报制作脚本保留了课程阶段的文件布局。它们可能需要未随库提供的原始工作簿、字体或模板，部分脚本会重写 output 下的同名结果。请在独立副本上运行。
+
+需要使用 `insert_model_relation_into_report.py` 或 `enhance_model_relation_in_report.py` 时，将有权修改的源文稿放在项目根目录下的 `local_inputs/report.docx`。该目录已加入 Git 忽略列表。

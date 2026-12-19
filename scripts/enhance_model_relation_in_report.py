@@ -7,9 +7,9 @@ from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.shared import Inches, Pt, RGBColor
 
 
-ROOT = Path("/Users/xinxinhuashe/Documents/1/python课")
+ROOT = Path(__file__).resolve().parents[1]
 BASE = ROOT / "小组共享材料" / "基于文本挖掘的小红书食品种草笔记情感对点赞热度的影响研究_补充模型关系版.docx"
-ORIGINAL = Path("/Users/xinxinhuashe/Library/Containers/com.tencent.xinWeChat/Data/Documents/xwechat_files/wxid_ah3md0gkwwsx22_bc68/temp/drag/基于文本挖掘的小红书食品种草笔记情感对点赞热度的影响研究.docx")
+ORIGINAL = (Path(__file__).resolve().parents[1] / "local_inputs" / "report.docx")
 OUT = ROOT / "小组共享材料" / "基于文本挖掘的小红书食品种草笔记情感对点赞热度的影响研究_模型关系增强版.docx"
 FIG = ROOT / "第四部分材料" / "图" / "报告_变量之间的模型关系图.png"
 

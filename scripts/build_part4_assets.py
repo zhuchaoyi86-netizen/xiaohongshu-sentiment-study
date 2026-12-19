@@ -17,7 +17,7 @@ matplotlib.rcParams["font.sans-serif"] = [
 matplotlib.rcParams["axes.unicode_minus"] = False
 
 
-ROOT = Path("/Users/xinxinhuashe/Documents/1/python课")
+ROOT = Path(__file__).resolve().parents[1]
 DATA_PATH = ROOT / "小组共享材料" / "小红书食品种草笔记_研究优化数据.csv"
 OUT_DIR = ROOT / "第四部分材料"
 FIG_DIR = OUT_DIR / "图"

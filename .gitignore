@@ -7,3 +7,7 @@ Thumbs.db
 python/
 
 /reproduced/
+
+/local_inputs/
+__pycache__/
+/小组共享材料/

@@ -5,7 +5,7 @@ import math
 from pathlib import Path
 
 
-BASE_DIR = Path("/Users/xinxinhuashe/Documents/1/python课")
+BASE_DIR = Path(__file__).resolve().parents[1]
 INPUT_FILE = BASE_DIR / "output/food_seed_notes/小红书食品种草笔记_情感分析数据.csv"
 OUTPUT_DIR = BASE_DIR / "output/food_seed_notes"
 

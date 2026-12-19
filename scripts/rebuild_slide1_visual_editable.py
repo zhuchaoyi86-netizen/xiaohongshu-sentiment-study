@@ -7,7 +7,7 @@ from pptx.enum.text import MSO_ANCHOR, PP_ALIGN
 from pptx.util import Inches, Pt
 
 
-OUT = Path("/Users/xinxinhuashe/Documents/1/python课/小组共享材料/第四部分_第1页视觉稿_可编辑试还原.pptx")
+OUT = (Path(__file__).resolve().parents[1] / "小组共享材料/第四部分_第1页视觉稿_可编辑试还原.pptx")
 
 
 NAVY = RGBColor(22, 45, 78)

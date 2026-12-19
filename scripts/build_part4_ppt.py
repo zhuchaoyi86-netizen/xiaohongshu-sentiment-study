@@ -8,7 +8,7 @@ from pptx.enum.text import PP_ALIGN, MSO_VERTICAL_ANCHOR
 from pptx.util import Inches, Pt
 
 
-ROOT = Path("/Users/xinxinhuashe/Documents/1/python课")
+ROOT = Path(__file__).resolve().parents[1]
 PART4_DIR = ROOT / "第四部分材料"
 FIG_DIR = PART4_DIR / "图"
 TAB_DIR = PART4_DIR / "表"

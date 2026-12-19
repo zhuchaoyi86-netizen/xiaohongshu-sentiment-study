@@ -5,7 +5,7 @@ from pathlib import Path
 from statistics import mean
 
 
-BASE_DIR = Path("/Users/xinxinhuashe/Documents/1/python课")
+BASE_DIR = Path(__file__).resolve().parents[1]
 INPUT_FILE = BASE_DIR / "output/food_seed_notes/小红书食品种草笔记_研究优化数据.csv"
 OUTPUT_DIR = BASE_DIR / "output/food_seed_notes"
 

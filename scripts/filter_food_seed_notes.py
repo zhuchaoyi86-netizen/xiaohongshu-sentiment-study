@@ -4,7 +4,7 @@ import csv
 from pathlib import Path
 
 
-BASE_DIR = Path("/Users/xinxinhuashe/Documents/1/python课")
+BASE_DIR = Path(__file__).resolve().parents[1]
 INPUT_FILE = BASE_DIR / "output/cleaned_xiaohongshu/小红书商品笔记_清洗后数据.csv"
 OUTPUT_DIR = BASE_DIR / "output/food_seed_notes"
 
