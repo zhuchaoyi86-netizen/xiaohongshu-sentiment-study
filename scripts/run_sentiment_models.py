@@ -6,9 +6,9 @@ from pathlib import Path
 from statistics import mean
 
 
-BASE_DIR = Path("/Users/xinxinhuashe/Documents/1/python课")
+BASE_DIR = Path(__file__).resolve().parents[1]
 INPUT_FILE = BASE_DIR / "output/food_seed_notes/小红书食品种草笔记_情感分析数据.csv"
-OUTPUT_DIR = BASE_DIR / "output/food_seed_notes"
+OUTPUT_DIR = BASE_DIR / "reproduced"
 
 
 def transpose(matrix: list[list[float]]) -> list[list[float]]:
@@ -122,6 +122,7 @@ def summarize_groups(rows: list[dict[str, float | str]]) -> list[list[object]]:
 
 
 def main() -> None:
+    OUTPUT_DIR.mkdir(exist_ok=True)
     rows = load_rows()
     y = [float(r["log_likes"]) for r in rows]
 

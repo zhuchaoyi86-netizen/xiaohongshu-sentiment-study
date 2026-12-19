@@ -5,3 +5,5 @@ Thumbs.db
 ~$*.pptx
 .ipynb_checkpoints/
 python/
+
+/reproduced/
